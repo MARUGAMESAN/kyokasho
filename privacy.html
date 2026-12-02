@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー｜教科書にのらない話</title>
+<meta name="description" content="教科書にのらない話 アップローダー（YouTube API サービスを利用する個人用ツール）のプライバシーポリシー。">
+<style>
+:root {
+  --bg: #faf7f0;
+  --paper: #ffffff;
+  --ink: #1d1b16;
+  --muted: #6b665c;
+  --line: #e4ded0;
+  --accent: #b3261e;
+  --accent-ink: #ffffff;
+  --mark: #ffe600;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15130f;
+    --paper: #1e1b16;
+    --ink: #f1ece2;
+    --muted: #a59f93;
+    --line: #34302a;
+    --accent: #e0574d;
+    --accent-ink: #15130f;
+    --mark: #8a7a00;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif;
+  line-height: 1.8;
+  font-size: 16px;
+}
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+header.site {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+.logo { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; letter-spacing: .02em; }
+.logo span { background: linear-gradient(transparent 60%, var(--mark) 60%); }
+nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 14px; }
+nav a:hover { color: var(--ink); }
+
+.hero { padding: 56px 0 40px; }
+.hero h1 { font-size: clamp(28px, 7vw, 44px); line-height: 1.3; margin: 0 0 12px; font-weight: 900; }
+.hero h1 mark { background: linear-gradient(transparent 58%, var(--mark) 58%); color: inherit; }
+.hero p { color: var(--muted); margin: 0 0 24px; font-size: 17px; }
+.btn {
+  display: inline-block; background: var(--accent); color: var(--accent-ink);
+  padding: 12px 22px; border-radius: 999px; font-weight: 700; text-decoration: none;
+}
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 8px 0 48px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.card h3 { margin: 0 0 6px; font-size: 16px; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+section { margin: 0 0 40px; }
+h2 { font-size: 20px; margin: 0 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+h3 { font-size: 17px; margin: 28px 0 8px; }
+.doc { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 24px 20px; margin: 32px 0 48px; }
+.doc h1 { font-size: 26px; margin: 0 0 4px; }
+.doc .meta { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+.doc ul { padding-left: 1.3em; }
+.doc li { margin: 4px 0; }
+.lang { border-top: 1px dashed var(--line); margin-top: 40px; padding-top: 24px; }
+.small { color: var(--muted); font-size: 14px; }
+
+footer.site { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 13px; }
+footer.site a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="./"><span>教科書にのらない話</span></a>
+    <nav><a href="./">トップ</a><a href="#en">English</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="doc">
+  <h1>プライバシーポリシー</h1>
+  <p class="meta">制定日：2026年12月2日</p>
+
+  <p>このポリシーは、YouTube チャンネル「教科書にのらない話」の運営者（以下「運営者」）が使う個人用ツール「教科書にのらない話 アップローダー」（以下「本ツール」）が、データをどう扱うかを説明するものです。</p>
+
+  <h3>1. YouTube API サービスの利用</h3>
+  <p>本ツールは YouTube API サービスを利用しています。本ツールを使う人は、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に同意したものとみなされます。Google によるデータの扱いは、<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>をご覧ください。</p>
+
+  <h3>2. 利用者</h3>
+  <p>本ツールは、運営者が自分の YouTube チャンネルに自分で作った動画を投稿するためだけに使います。一般には公開しておらず、運営者以外の Google アカウントや YouTube チャンネルにはアクセスしません。</p>
+
+  <h3>3. アクセスする情報と使い道</h3>
+  <ul>
+    <li><strong>チャンネルの基本情報</strong>（チャンネル ID・チャンネル名）：投稿先が正しいチャンネルか確かめるために使います。</li>
+    <li><strong>動画の情報</strong>（タイトル・説明・タグ・公開設定・公開予定日時・再生数などの公開統計）：投稿した動画の設定が正しいか確かめ、運営者自身の投稿記録を作るために使います。</li>
+    <li><strong>動画のアップロード</strong>：運営者が作った動画ファイルと、そのタイトル・説明・タグを、運営者のチャンネルに投稿します。</li>
+  </ul>
+  <p>上の目的以外には使いません。広告、販売、ほかの人のプロフィール作成などには使いません。</p>
+
+  <h3>4. 保存する場所</h3>
+  <ul>
+    <li>Google のログインで発行されるアクセストークンは、運営者のパソコンの中だけに保存します（ファイルの権限で本人しか読めないようにしています）。外部のサーバーには送りません。</li>
+    <li>投稿した動画の URL・タイトル・公開日時・再生数は、運営者のパソコンの中の投稿記録に保存します。</li>
+    <li>本ツールは、閲覧者の端末に Cookie などの情報を保存しません。このウェブサイトも Cookie やアクセス解析を使っていません。</li>
+  </ul>
+
+  <h3>5. 第三者への提供</h3>
+  <p>本ツールが取得した情報を、第三者に販売・提供・共有することはありません。ただし、動画の投稿などで Google（YouTube）にデータを送ることは除きます。</p>
+
+  <h3>6. アクセスの取り消しと削除</h3>
+  <p>本ツールへのアクセス許可は、<a href="https://security.google.com/settings/security/permissions">Google アカウントのセキュリティ設定（サードパーティのアクセス）</a>からいつでも取り消せます。取り消すと、本ツールは YouTube にアクセスできなくなります。また、運営者のパソコンに保存したトークンと投稿記録は、運営者がいつでも削除できます。取り消しから7日以内に、保存したトークンを削除します。</p>
+
+  <h3>7. 変更</h3>
+  <p>このポリシーを変えるときは、このページを更新し、制定日の下に改定日を書きます。</p>
+
+  <h3>8. お問い合わせ</h3>
+  <p>CONTACT_PLACEHOLDER</p>
+
+  <div class="lang" id="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 2, 2026</p>
+
+    <p>This policy explains how "Kyokasho ni Noranai Hanashi Uploader" (the "Tool"), a personal tool used by the operator of the YouTube channel "教科書にのらない話" (the "Operator"), handles data.</p>
+
+    <h3>1. Use of YouTube API Services</h3>
+    <p>The Tool uses YouTube API Services. By using the Tool, users agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. For how Google handles data, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h3>2. Who uses the Tool</h3>
+    <p>The Tool is used only by the Operator to upload videos the Operator created to the Operator's own YouTube channel. It is not offered to the public and does not access any other Google account or YouTube channel.</p>
+
+    <h3>3. Information accessed and how it is used</h3>
+    <ul>
+      <li><strong>Basic channel information</strong> (channel ID and title): to confirm that videos are uploaded to the correct channel.</li>
+      <li><strong>Video information</strong> (title, description, tags, privacy status, scheduled publish time, and public statistics such as view counts): to confirm that uploaded videos are configured correctly and to keep the Operator's own upload log.</li>
+      <li><strong>Video upload</strong>: to upload video files created by the Operator, with their titles, descriptions and tags, to the Operator's channel.</li>
+    </ul>
+    <p>The data is not used for any other purpose, including advertising, sale, or profiling.</p>
+
+    <h3>4. Storage</h3>
+    <ul>
+      <li>OAuth access/refresh tokens are stored only on the Operator's own computer, readable only by the Operator, and are never sent to any other server.</li>
+      <li>URLs, titles, publish times and view counts of uploaded videos are stored in an upload log on the Operator's computer.</li>
+      <li>The Tool does not store cookies or other information on users' devices. This website does not use cookies or analytics.</li>
+    </ul>
+
+    <h3>5. Sharing</h3>
+    <p>Information obtained by the Tool is not sold, shared or disclosed to any third party, except for data sent to Google (YouTube) to perform uploads.</p>
+
+    <h3>6. Revoking access and deletion</h3>
+    <p>Access can be revoked at any time via the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Once revoked, the Tool can no longer access YouTube. Stored tokens and logs on the Operator's computer can be deleted at any time; stored tokens are deleted within 7 days after access is revoked.</p>
+
+    <h3>7. Changes</h3>
+    <p>Any changes will be posted on this page with a revision date.</p>
+
+    <h3>8. Contact</h3>
+    <p>CONTACT_PLACEHOLDER_EN</p>
+  </div>
+</article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    © 2026 教科書にのらない話 ・ <a href="./">トップ</a> ・ <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ・ <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+  </div>
+</footer>
+</body>
+</html>
