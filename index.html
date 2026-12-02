@@ -78,13 +78,17 @@ h3 { font-size: 17px; margin: 28px 0 8px; }
 
 footer.site { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 13px; }
 footer.site a { color: var(--muted); }
+.api { background: var(--paper); border: 1px solid var(--line); border-left: 6px solid #ff0033; border-radius: 12px; padding: 16px 18px; }
+.api p { margin: 6px 0; }
+.api-badge { font-weight: 800; font-size: 17px; }
+.yt { display: inline-block; background: #ff0033; color: #fff; border-radius: 6px; font-size: 12px; padding: 1px 7px; margin-right: 6px; vertical-align: 2px; }
 </style>
 </head>
 <body>
 <header class="site">
   <div class="wrap">
     <a class="logo" href="./"><span>教科書にのらない話</span></a>
-    <nav><a href="privacy.html">プライバシーポリシー</a></nav>
+    <nav><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
   </div>
 </header>
 
@@ -104,7 +108,13 @@ footer.site a { color: var(--muted); }
   <section>
     <h2>このサイトについて</h2>
     <p>このサイトは YouTube チャンネル「教科書にのらない話」の公式サイトです。</p>
-    <p>運営者は、自分のチャンネルに動画をアップロードするための個人用ツール「教科書にのらない話 アップローダー」を使っています。このツールは YouTube API サービスを利用しています。運営者本人のチャンネル以外にはアクセスしません。データの扱いは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    <p>運営者は、自分のチャンネルに動画をアップロードするための個人用ツール「教科書にのらない話 アップローダー」を使っています。運営者本人のチャンネル以外にはアクセスしません。</p>
+    <div class="api">
+      <p class="api-badge"><span class="yt">▶</span> YouTube API Services を利用しています</p>
+      <p>「教科書にのらない話 アップローダー」は YouTube API Services を利用しています。利用には <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a> が適用され、Google によるデータの扱いは <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a> に従います。</p>
+      <p><a href="privacy.html"><strong>プライバシーポリシー</strong></a> ・ <a href="terms.html"><strong>利用規約</strong></a></p>
+      <p class="small">"Kyokasho ni Noranai Hanashi Uploader" uses YouTube API Services. See our <a href="privacy.html#en">Privacy Policy</a> and <a href="terms.html#en">Terms of Use</a>.</p>
+    </div>
   </section>
 
   <section>
@@ -115,7 +125,7 @@ footer.site a { color: var(--muted); }
 
 <footer class="site">
   <div class="wrap">
-    © 2026 教科書にのらない話 ・ <a href="privacy.html">プライバシーポリシー / Privacy Policy</a> ・ <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>
+    © 2026 教科書にのらない話 ・ <a href="privacy.html">プライバシーポリシー / Privacy Policy</a> ・ <a href="terms.html">利用規約 / Terms of Use</a> ・ <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>
   </div>
 </footer>
 </body>
